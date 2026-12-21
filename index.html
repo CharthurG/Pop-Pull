@@ -616,6 +616,14 @@ h2{animation:none}
 .wpk{margin-top:10px}.wpkc{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px;border-radius:14px;background:rgba(255,255,255,.1)}.wpkc>span{font-size:40px}.wpkc small{flex:1;min-width:180px}
 .wcal{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}.wday{display:grid;gap:2px;padding:8px;border-radius:12px;background:rgba(255,255,255,.1);color:inherit;text-align:center}.wday span{font-size:26px}.wday small{font-size:11px}.wday.ready{background:linear-gradient(135deg,#ffd23f,#ff5d8f);color:#1a1033;animation:glow 1s ease-in-out infinite alternate}.wday.got{opacity:.6}
 .ishop{margin-top:28px}.isg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.isc{display:grid;gap:4px;padding:12px;border-radius:14px;background:rgba(255,255,255,.08);border-top:4px solid var(--rc,#7a4dff)}.isc .ie{font-size:34px}.isc small{opacity:.85;font-size:12px}.isc button{margin-top:4px}.bagc{background:linear-gradient(135deg,rgba(123,77,255,.3),rgba(62,203,224,.2))}
+#spdlg{max-width:440px;width:92vw;border:0;border-radius:18px;padding:18px;background:#fff;color:#1a1033}#spdlg::backdrop{background:#0008}
+#spdlg h3{margin:0 0 4px}#spdlg .sph{font-size:.85rem;margin:0 0 10px;color:#544}#spdlg label{display:block;font-weight:700;font-size:.85rem}
+#spdlg input[list]{width:100%;padding:8px;border-radius:10px;border:2px solid #ccd;margin-top:4px;font:inherit}
+#spdrop{margin:10px 0;padding:16px;border:2px dashed #99a;border-radius:12px;text-align:center;font-size:.9rem}#spdrop:focus{outline:3px solid #ffd23f}
+#spprev img{width:150px;height:130px;object-fit:cover;border-radius:10px;display:block;margin:0 auto 8px}
+#spdlg .sprow{display:flex;gap:8px}#spdlg button{border:0;border-radius:10px;padding:8px 12px;font:inherit;font-weight:700;cursor:pointer;background:#eef}
+#spsave{background:#ff5c8a!important;color:#fff}#spsave:disabled{opacity:.45;cursor:default}#spmsg{min-height:1.2em;font-size:.85rem;margin:8px 0}
+#spdlg h4{margin:10px 0 6px}#splist{max-height:200px;overflow:auto}.spit{display:flex;align-items:center;gap:8px;margin:4px 0}.spit img{width:44px;height:38px;object-fit:cover;border-radius:6px}.spit span{flex:1}
 .wq .qc{color:#1a1033}.ego button:disabled{opacity:1;color:#fff;background:rgba(255,255,255,.12)}.ego button.ok{background:#2fc77a!important}.ego button.bad{background:#ff5d8f!important}
 .wq{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.wchamp{font-weight:800;margin-top:10px}
 body.winter::after{content:'';position:fixed;inset:-100px 0 0 0;pointer-events:none;z-index:4;background-image:radial-gradient(3px 3px at 10% 20%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 30% 60%,#fff 50%,transparent 51%),radial-gradient(4px 4px at 50% 10%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 70% 40%,#fff 50%,transparent 51%),radial-gradient(3px 3px at 85% 75%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 20% 85%,#fff 50%,transparent 51%),radial-gradient(3px 3px at 60% 90%,#fff 50%,transparent 51%);background-size:300px 300px;opacity:.55;animation:snowf 14s linear infinite}
@@ -954,7 +962,10 @@ dialog .ghost{background:#eee;color:var(--pink-ink)}
   </div>
 </div>
 
-<script>
+<script data-pp>
+const SRC0=(()=>{try{const d=document.documentElement.cloneNode(true);d.querySelectorAll('script:not([data-pp])').forEach(e=>e.remove());d.querySelectorAll('head>*').forEach(e=>{if(!/^(META|TITLE|STYLE|LINK)$/.test(e.tagName))e.remove()});return '<!DOCTYPE html>\n'+d.outerHTML+'\n'}catch(e){return ''}})();
+const SHARED_PICS={};
+const okData=v=>typeof v=='string'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(v);
 {
 const PACK=300;
 const R={common:{n:'Common',w:60,ref:10},rare:{n:'Rare',w:27,ref:25},epic:{n:'Epic',w:10,ref:60},legendary:{n:'Legendary',w:3,ref:150},mythical:{n:'Mythical',w:.2,ref:500}};
@@ -5051,12 +5062,13 @@ try{P=JSON.parse(localStorage.getItem(PKEY))||{}}catch(e){P={}}
 {const MIG=[[1833, 1081], [1987, 291], [1988, 292], [1990, 1242], [1759, 971], [1778, 707], [1781, 708], [1772, 704], [1752, 970], [1801, 339], [1807, 340], [1939, 1213], [1942, 1214], [1953, 1201], [1954, 1203], [1744, 966], [1911, 1182], [1868, 616], [1910, 1180]];if(!S.mig1){for(const [d,k] of MIG){if(S.have&&S.have[d]){S.have[k]=(S.have[k]||0)+S.have[d];delete S.have[d]}if(S.up&&S.up[d]){S.up[k]=Math.max(S.up[k]||1,S.up[d]);delete S.up[d]}if(S.fav&&S.fav[d]){S.fav[k]=1;delete S.fav[d]}if(S.deck)S.deck=S.deck.map(x=>x==d?k:x).filter((x,i,a)=>a.indexOf(x)==i)}S.mig1=1;S.migP=1;save()}}
 {const MIG=[[1833, 1081], [1987, 291], [1988, 292], [1990, 1242], [1759, 971], [1778, 707], [1781, 708], [1772, 704], [1752, 970], [1801, 339], [1807, 340], [1939, 1213], [1942, 1214], [1953, 1201], [1954, 1203], [1744, 966], [1911, 1182], [1868, 616], [1910, 1180]];if(S.migP==1){let ch=0;for(const [d,k] of MIG){if(P[d]){if(!P[k])P[k]=P[d];delete P[d];ch=1}}S.migP=2;try{if(ch)localStorage.setItem(PKEY,JSON.stringify(P))}catch(e){}save()}}
 const savePics=()=>{try{localStorage.setItem(PKEY,JSON.stringify(P));return true}catch(e){return false}};
+const picOf=id=>okData(P[id])?P[id]:okData(SHARED_PICS[id])?SHARED_PICS[id]:'';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const ini=n=>n.split(/[\s-]+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
 let filter='all',pulls=[];
 
-const cardHTML=c0=>{const c=S.have&&S.have[c0.id]&&star(c0.id)>1?eff(c0):c0;return `<div class="card ${c.r}${stc(c0)}"><div class="art">${c.star>1?`<span class="stars">${'★'.repeat(c.star)}</span>`:''}<span class="rar">${R[c.r].n}</span>${P[c.id]&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(P[c.id])?`<img src="${P[c.id]}" alt="">`:`<span class="mono"><i>${c.e}</i>${esc(ini(c.n))}</span>`}<span class="trb">${TRT[c.tr].n}</span><span class="pwr">${c.t}</span></div><div class="txt"><h3>${esc(c.n)}</h3><div class="fr">${esc(c.f)}</div><div class="sts">${SK.map(([k,,a])=>`<span><i>${a}</i>${c[k]}</span>`).join('')}</div></div></div>`};
+const cardHTML=c0=>{const c=S.have&&S.have[c0.id]&&star(c0.id)>1?eff(c0):c0;return `<div class="card ${c.r}${stc(c0)}"><div class="art">${c.star>1?`<span class="stars">${'★'.repeat(c.star)}</span>`:''}<span class="rar">${R[c.r].n}</span>${picOf(c.id)?`<img src="${picOf(c.id)}" alt="">`:`<span class="mono"><i>${c.e}</i>${esc(ini(c.n))}</span>`}<span class="trb">${TRT[c.tr].n}</span><span class="pwr">${c.t}</span></div><div class="txt"><h3>${esc(c.n)}</h3><div class="fr">${esc(c.f)}</div><div class="sts">${SK.map(([k,,a])=>`<span><i>${a}</i>${c[k]}</span>`).join('')}</div></div></div>`};
 
 function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)}
 
@@ -5692,7 +5704,7 @@ $('qmore').addEventListener('click',()=>{qlim+=24;renderQuests()});
 $('qgrid').addEventListener('click',e=>{const b=e.target.closest('[data-qc]');if(!b||b.disabled)return;const q=QL.find(x=>x.id==b.dataset.qc);if(!q||S.qc[q.id]||q.get()<q.n)return;S.qc[q.id]=1;S.coins+=q.coins;S.free+=q.pack;sfx('coin');const [x,y]=ctr(b);burst(x,y,80,COL.legendary,1.2);floatTxt(x,y-30,'+'+q.coins+' coins');if(q.pack)setTimeout(()=>toast(`+${q.pack} free pack${q.pack>1?'s':''}!`),500);save();stats();renderQuests()});
 const DIFF={easy:{n:'Easy',d:-4,pay:50},normal:{n:'Normal',d:0,pay:100},hard:{n:'Hard',d:3,pay:200}};
 let diff='normal',B=null,pq='';
-const okPic=c=>P[c.id]&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(P[c.id]);
+const okPic=c=>!!picOf(c.id);
 const DMAX=()=>S.dsize==10?10:5;
 const deckIds=()=>(S.deck||[]).filter(id=>BY[id]&&S.have[id]).slice(0,DMAX());
 function renderArena(){
@@ -5878,7 +5890,7 @@ function endN(win){
   else{B.pay=10;S.losses=(S.losses||0)+1;addLog('You lost this one. +10 coins for trying.')}
   S.coins+=B.pay;if(win){sfx('win');track('win');if(diff=='hard')track('hard');setTimeout(()=>{rain(180,COL.legendary);floatTxt(innerWidth/2,innerHeight/2,'VICTORY!','#ffd23f',true)},500)}gainXP(win?{easy:30,normal:50,hard:80}[diff]:10);save();stats();$('wl').textContent=`Wins ${S.wins||0} · Losses ${S.losses||0}`;drawBattle();
 }
-function ftr(x){return `<div class="ftr ${x.c.r}${x.hit?' hit':''}"><div class="fh"><b>${esc(x.c.n)}${x.boss?'<span class="boss-tag">BOSS</span>':''}${x.c.star>1?' '+'★'.repeat(x.c.star):''}</b><span>${x.c.t}</span></div><div class="fart">${okPic(x.c)?`<img src="${P[x.c.id]}" alt="">`:`<b><i>${x.c.e}</i>${esc(ini(x.c.n))}</b>`}</div><div class="hp${(x.dh??x.hp)<x.max*.3?' low':''}" data-to="${(x.dh??x.hp)/x.max*100}"><span class="trail" style="width:${(x.pr??x.hp/x.max)*100}%"></span><span class="now" style="width:${(x.pr??x.hp/x.max)*100}%"></span></div><div class="hpt"><span class="hpn">${x.dh??x.hp}</span> / ${x.max} HP${(x.dh!=null?x.dh<=0:x.ko)?' · knocked out':''}${x.shield?' · shield '+x.shield:''}${x.burn?' · burning':''}${x.psn?' · poisoned':''}${x.stun?' · stunned':''}${x.conf?' · confused':''}${x.charged?' · powered up':''}${x.boost?' · fired up':''}${x.d&&(x.d.sp||x.d.sg||x.d.df)?' · '+['sp','sg','df'].filter(k=>x.d[k]).map(k=>({sp:'SPD',sg:'STR',df:'DEF'})[k]+' -'+x.d[k]).join(' '):''}</div><div class="fst">SPD ${x.c.sp} · STA ${x.c.st} · STR ${x.c.sg} · DEF ${x.c.df}</div><div class="ftrait"><b>${TRT[x.tr].n}</b> ${TRT[x.tr].d}</div>${x.rp?`<div class="ftrait rkp"><b>★ ${RKPB[x.rp][1]}</b> ${RKPB[x.rp][2]}${x.rp=='hero'&&x.ngu?' (used)':''}</div>`:''}<div class="fmv"><span><b>${esc(x.mv)}</b> ${EFX[x.mvE].n}</span>${x.rk?`<span><b>★ ${esc(x.rk)}</b> ${EFX[x.rkE].n}</span>`:''}<span><b>⚡ ${esc(x.ul)}</b> ${EFX[x.ulE].n}${x.ultUsed?' (used)':''}</span></div></div>`}
+function ftr(x){return `<div class="ftr ${x.c.r}${x.hit?' hit':''}"><div class="fh"><b>${esc(x.c.n)}${x.boss?'<span class="boss-tag">BOSS</span>':''}${x.c.star>1?' '+'★'.repeat(x.c.star):''}</b><span>${x.c.t}</span></div><div class="fart">${okPic(x.c)?`<img src="${picOf(x.c.id)}" alt="">`:`<b><i>${x.c.e}</i>${esc(ini(x.c.n))}</b>`}</div><div class="hp${(x.dh??x.hp)<x.max*.3?' low':''}" data-to="${(x.dh??x.hp)/x.max*100}"><span class="trail" style="width:${(x.pr??x.hp/x.max)*100}%"></span><span class="now" style="width:${(x.pr??x.hp/x.max)*100}%"></span></div><div class="hpt"><span class="hpn">${x.dh??x.hp}</span> / ${x.max} HP${(x.dh!=null?x.dh<=0:x.ko)?' · knocked out':''}${x.shield?' · shield '+x.shield:''}${x.burn?' · burning':''}${x.psn?' · poisoned':''}${x.stun?' · stunned':''}${x.conf?' · confused':''}${x.charged?' · powered up':''}${x.boost?' · fired up':''}${x.d&&(x.d.sp||x.d.sg||x.d.df)?' · '+['sp','sg','df'].filter(k=>x.d[k]).map(k=>({sp:'SPD',sg:'STR',df:'DEF'})[k]+' -'+x.d[k]).join(' '):''}</div><div class="fst">SPD ${x.c.sp} · STA ${x.c.st} · STR ${x.c.sg} · DEF ${x.c.df}</div><div class="ftrait"><b>${TRT[x.tr].n}</b> ${TRT[x.tr].d}</div>${x.rp?`<div class="ftrait rkp"><b>★ ${RKPB[x.rp][1]}</b> ${RKPB[x.rp][2]}${x.rp=='hero'&&x.ngu?' (used)':''}</div>`:''}<div class="fmv"><span><b>${esc(x.mv)}</b> ${EFX[x.mvE].n}</span>${x.rk?`<span><b>★ ${esc(x.rk)}</b> ${EFX[x.rkE].n}</span>`:''}<span><b>⚡ ${esc(x.ul)}</b> ${EFX[x.ulE].n}${x.ultUsed?' (used)':''}</span></div></div>`}
 const bench=(team,cur)=>team.map((x,i)=>`<span class="${x.ko?'ko':''}${i==cur?' on':''}" title="${esc(x.c.n)}">${x.c.e}</span>`).join('');
 function drawBattle(){
   const M=B.me[B.a],F=B.foe[B.b];
@@ -6281,7 +6293,7 @@ $('hilo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 {const _t=tabBadges;tabBadges=function(){const b=_t();b.packs=(b.packs||0)+bonusReady();return b}}
 renderBonus();renderHL();renderTabs();
 /* ===== cooler battles: clear attacks, cinematic ultimates, arenas, intro, report, friend challenges ===== */
-function fArt(c,cls){return okPic(c)?`<img class="${cls||''}" src="${P[c.id]}" alt="">`:`<b class="${cls||''}"><i>${c.e}</i>${esc(ini(c.n))}</b>`}
+function fArt(c,cls){return okPic(c)?`<img class="${cls||''}" src="${picOf(c.id)}" alt="">`:`<b class="${cls||''}"><i>${c.e}</i>${esc(ini(c.n))}</b>`}
 function pnl(s){const el=$(s=='me'?'meF':'foeF');return el&&el.querySelector('.ftr')}
 function capFx(e,pn){const cap=$('acap');const A=e.cid!=null?BY[e.cid]:null,T=e.tid!=null?BY[e.tid]:null;let h='';
   if(e.dmg!=null&&A&&T)h=`<span class="ca">${A.e} ${esc(A.n)}</span><span class="carr">➜</span><span class="ct">${T.e} ${esc(T.n)}</span><span class="cd${e.crit?' crit':''}">−${e.dmg}${e.crit?' CRITICAL!':''}${e.ko?' · K.O.!':''}</span>`;
@@ -6766,6 +6778,43 @@ RIVALS.push(
  {id:'council',n:'The Hero Council',e:'🦸',tag:'Hero',fr:null,tg:40,sz:5,d:'The greatest heroes from every universe, united against you.'});
 RIVALS.sort((a,b)=>(a.id=='mythm')-(b.id=='mythm')||a.tg-b.tg);
 renderRivals();
+
+/* ===== secret: pictures for everyone (tap the title 5 times) ===== */
+{let taps=0,tt=null,art=null,sel=null,img=null;
+ setTimeout(()=>{try{claude.use('artifact').then(a=>{art=a})}catch(e){}},0);
+ const h1=document.querySelector('h1');
+ if(h1)h1.addEventListener('click',()=>{taps++;clearTimeout(tt);tt=setTimeout(()=>taps=0,1500);if(taps>=5){taps=0;openSP()}});
+ const dlg=document.createElement('dialog');dlg.id='spdlg';
+ dlg.innerHTML=`<h3>🖼️ Pictures for everyone</h3><p class="sph">Pictures saved here show on every player's cards. Ones added the normal way only show for you.</p>
+ <label>Character<input id="spname" list="spnames" placeholder="Type a character name" autocomplete="off"></label><datalist id="spnames"></datalist>
+ <div id="spdrop" tabindex="0">Paste a picture here (Ctrl/Cmd+V) or <button id="spfilebtn" type="button">choose a file</button><input type="file" id="spfile" accept="image/*" hidden></div>
+ <div id="spprev"></div><div class="sprow"><button id="spsave" disabled>Save for everyone</button><button id="spclose" type="button">Close</button></div>
+ <div id="spmsg" role="status"></div><h4>Saved for everyone (<span id="spcount">0</span>)</h4><div id="splist"></div>`;
+ document.body.appendChild(dlg);
+ const q=id=>dlg.querySelector('#'+id);
+ function openSP(){const dl=q('spnames');if(!dl.childElementCount)dl.innerHTML=C.map(c=>`<option value="${esc(c.n)}">`).join('');renderList();q('spmsg').textContent=art?'':'Saving only works while Pop Pull is open in Claude.';try{dlg.showModal()}catch(e){}}
+ function renderList(){const ids=Object.keys(SHARED_PICS).filter(i=>BY[i]);q('spcount').textContent=ids.length;
+  q('splist').innerHTML=ids.map(i=>`<div class="spit"><img src="${SHARED_PICS[i]}" alt=""><span>${esc(BY[i].n)}</span><button data-sprm="${i}">Remove</button></div>`).join('')||'<small>None yet.</small>'}
+ function upd(){const n=q('spname').value.trim().toLowerCase();const c=C.find(x=>x.n.toLowerCase()==n);sel=c?c.id:null;q('spsave').disabled=!(sel!=null&&img)}
+ q('spname').addEventListener('input',upd);
+ function take(f){if(!f||!/^image\//.test(f.type))return;const url=URL.createObjectURL(f),im=new Image();
+  im.onload=()=>{const W=300,H=260,cv=document.createElement('canvas');cv.width=W;cv.height=H;const k=Math.max(W/im.width,H/im.height),w=im.width*k,h=im.height*k;
+   cv.getContext('2d').drawImage(im,(W-w)/2,(H-h)/2,w,h);URL.revokeObjectURL(url);img=cv.toDataURL('image/jpeg',.82);q('spprev').innerHTML=`<img src="${img}" alt="Preview">`;upd()};
+  im.onerror=()=>{URL.revokeObjectURL(url);q('spmsg').textContent='That could not be read as an image.'};im.src=url}
+ dlg.addEventListener('paste',e=>{const it=[...(e.clipboardData?.items||[])].find(x=>x.type.startsWith('image/'));if(it){e.preventDefault();take(it.getAsFile())}});
+ q('spfilebtn').addEventListener('click',()=>{q('spfile').value='';q('spfile').click()});
+ q('spfile').addEventListener('change',()=>take(q('spfile').files[0]));
+ q('spclose').addEventListener('click',()=>dlg.close());
+ async function pub(msg){if(!art||!SRC0){q('spmsg').textContent='Saving only works while Pop Pull is open in Claude.';return false}
+  const html=SRC0.replace(/^const SHARED_PICS=.*;$/m,()=>'const SHARED_PICS='+JSON.stringify(SHARED_PICS)+';');
+  q('spmsg').textContent='Saving and updating the game for everyone…';q('spsave').disabled=true;
+  try{await art.publish(html);q('spmsg').textContent=msg;return true}
+  catch(e){const c=e&&(e.code||e.name||e.message)||'';q('spmsg').textContent=/writer|grant/.test(c)?'Only the owner can save pictures for everyone.':/conflict/.test(c)?'The game was just updated. Try again.':'Could not save: '+c;return false}}
+ q('spsave').addEventListener('click',async()=>{if(sel==null||!img)return;const prev=SHARED_PICS[sel];SHARED_PICS[sel]=img;
+  if(!await pub('Saved! Everyone will see it on '+BY[sel].n+'.')){if(prev)SHARED_PICS[sel]=prev;else delete SHARED_PICS[sel];upd()}});
+ q('splist').addEventListener('click',async e=>{const b=e.target.closest('[data-sprm]');if(!b)return;const i=b.dataset.sprm,prev=SHARED_PICS[i];delete SHARED_PICS[i];
+  if(!await pub('Removed.'))SHARED_PICS[i]=prev;renderList()});
+}
 
 const GIFTS={};
 function gift(code){const h=(typeof code=='string'?code:location.hash.slice(1)).trim().replace(/^#/,'');if(typeof code=='string'&&!GIFTS[h]){toast('That code does not work.');return}if(!GIFTS[h])return;S.gifts=S.gifts||{};if(S.gifts[h]){toast('That gift was already claimed.');}else{S.gifts[h]=1;const v=GIFTS[h],was=S.coins;if(typeof v=='string'){S.coins=+v.slice(1);save();stats();setTimeout(()=>toast(`Coins set to ${S.coins.toLocaleString()}.`),500)}else{S.coins=Math.max(0,S.coins+v);save();stats();setTimeout(()=>{if(v<0){toast(`${(was-S.coins).toLocaleString()} coins removed.`)}else{sfx('coin');rain(160,COL.legendary);toast(`Gift received: ${v.toLocaleString()} coins!`)}},500)}}try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}
